@@ -3,7 +3,7 @@
 # static Linux binary (CGO_ENABLED=0) managed by systemd.
 
 # Base image pinned by multi-arch OCI index digest (golang:1.26.11-bookworm).
-FROM golang:1.26.11-bookworm@sha256:ea47ee45f1284d60f9cc09cb2c3bb4f508c256b640bd8bb30342ff13d1adcb52
+FROM golang:1.26.12-bookworm@sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff
 
 ARG GOLANGCI_LINT_VERSION=2.15.0
 ARG GOFUMPT_VERSION=v0.12.0
